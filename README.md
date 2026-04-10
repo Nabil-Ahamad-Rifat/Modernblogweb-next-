@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Modern Engineering Blog Platform
 
-## Getting Started
+A premium, production-ready blog application built with **Next.js (App Router)** and **Tailwind CSS**. Designed for high performance, excellent SEO, and a stunning user experience.
 
-First, run the development server:
+![Banner](https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## ✨ Features
+
+- **🌓 Dynamic Theme Support**: Seamless Light/Dark mode with persistence using `next-themes` logic.
+- **📱 Responsive Design**: Mobile-first architecture with glassmorphism and modern UI components.
+- **🔍 Advanced Filtering**: Functional search, category tabs, and sorting (Newest, Oldest, A-Z).
+- **🛤️ Dynamic Routing**: Fully typed routes for blog posts, categories, and author details.
+- **📄 Pagination**: URL-aware functional pagination for smooth navigation.
+- **🛠️ Admin Dashboard**: Dedicated UI for managing content and tracking analytics.
+- **📈 SEO Optimized**: Dynamic metadata generation for every page ensuring maximum search visibility.
+- **⚡ Performance**: Optimized image loading via Next.js `Image` component and ISR ready API architecture.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 15+ (App Router)](https://nextjs.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/)
+- **Typography**: [Inter Font](https://fonts.google.com/specimen/Inter)
+- **Data Fetching**: Typed Fetch API with ISR revalidation
+- **Mock Data**: Custom enrichment layer over JSONPlaceholder
+
+## 📂 Project Structure
+
+```text
+src/
+├── app/              # Next.js App Router (Pages & API)
+│   ├── blog/         # Blog Feed & Article Details
+│   ├── category/     # Category Landers
+│   ├── dashboard/    # Admin Control Panel
+│   └── ...           # About, Contact, Error, Loading
+├── component/        # React Components
+│   ├── shared/       # Reusable UI (Navbar, Footer, Cards)
+│   └── ...           
+├── context/          # State Management (Theme Context)
+├── data/             # Mock Data & Enrichment Logic
+├── lib/              # API Utilities & Helper Functions
+└── type/             # TypeScript Interfaces & Types
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Clone & Install**:
+   ```bash
+   git clone <repository-url>
+   cd newsportal
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Environment Setup**:
+   Ensure you have the latest version of Node.js installed.
 
-## Learn More
+3. **Run Development Server**:
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+4. **Build for Production**:
+   ```bash
+   npm run build
+   npm start
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🧠 Design Philosophy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project follows a **Modified Glassmorphism** aesthetic. We use high-impact gradients, subtle borders, and `backdrop-blur` effects to create a premium feel without sacrificing readability.
 
-## Deploy on Vercel
+- **Primary Brand Color**: Indigo (`#6366f1`)
+- **Accent Color**: Violet (`#8b5cf6`)
+- **Interaction**: Micro-animations and `card-hover` effects for an active feel.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ❤️ by **Antigravity AI** for **Nabil Ahmad Rifat**.
