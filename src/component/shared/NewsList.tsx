@@ -5,7 +5,7 @@ import React, { useEffect, useState } from 'react'
 import NewsCard from './NewsCard'
 
 function NewsList() {
-    const [news, setNews]= useState<News>([])
+    const [news, setNews]= useState<News[]>([])
     const [search, setsearch] = useState<string>("")
     const [catagori, setcatagori] = useState<string>("")
     useEffect(()=>{
@@ -19,9 +19,9 @@ function NewsList() {
     <div>
         <div className=''>
             {
-                news.map((items: News)=>(
-                    
-                    <NewsCard key={items?.id} items={items}/>
+                news?.map((items: News)=>(
+
+                    <NewsCard key={items?.id} item={items}/>        
                 ))
             }
         </div>

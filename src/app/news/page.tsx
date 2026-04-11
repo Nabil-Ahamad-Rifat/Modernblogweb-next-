@@ -1,9 +1,8 @@
 import React from 'react'
-import newslist from './../../component/newslist';
 import NewsList from '@/component/shared/NewsList';
 
 function page() {
-  
+
   return (
     <div>
         <div className='py-8'>
